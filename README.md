@@ -2,7 +2,7 @@
 
 🎓 B.Tech CSE (Data Science) Student at IPS Academy, Indore
 
-💻 Full Stack Developer passionate about building modern web applications and solving real-world problems.
+💻 MERN Stack Developer passionate about building modern web applications and solving real-world problems.
 
 ---
 
